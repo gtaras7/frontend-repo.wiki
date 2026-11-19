@@ -1,0 +1,6 @@
+- [Home](https://github.com/gtaras7/frontend-repo/wiki/Home)
+- [Local setup](https://github.com/gtaras7/frontend-repo/wiki/Local-setup)
+- [Commit and PR workflow](https://github.com/gtaras7/frontend-repo/wiki/Commit-and-PR-workflow)
+- [Tooling files explained](https://github.com/gtaras7/frontend-repo/wiki/Tooling-files-explained)
+- [Project map and demo boundaries](https://github.com/gtaras7/frontend-repo/wiki/Project-map-and-demo-boundaries)
+- [Testing and troubleshooting](https://github.com/gtaras7/frontend-repo/wiki/Testing-and-troubleshooting)
