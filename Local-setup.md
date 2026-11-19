@@ -1,6 +1,6 @@
 ## Run the demo
 
-Use Node.js 22 and npm. From a terminal:
+Use Node.js 22 and npm. To run the demo, clone the repo below. To contribute without write access, fork the repo on GitHub and clone your fork instead; open your PR against `gtaras7/frontend-repo:main`.
 
 ```bash
 git clone https://github.com/gtaras7/frontend-repo.git

@@ -1,7 +1,7 @@
 
 <!-- notionvc: b76387ff-0741-43f3-a830-4b2acd6b837c -->Welcome to the CardioGuard frontend team. Start by running the bilingual onboarding demo. You do not need a backend account or patient data to work on a screen.
 
-**Team workflow:** Students open PRs. A senior reviews, approves and merges to `main`.
+**Team workflow:** Students open PRs. Giorgos (`@gtaras7`), the only senior reviewer, approves and merges them into `main`.
 
 | I want to… | Start here |
 | --- | --- |
