@@ -1,21 +1,13 @@
-**Edit a component → stage it → commit.** Work on a feature branch, not `main`. For example, for a ticket that changes the shared Button:
+## Students: open a pull request
 
-```bash
-git switch main
-git pull --ff-only
-git switch -c fix/button-contrast
-# Edit the component and any related tests.
-git diff
-git add components/ui/01-actions/Button.tsx
-git diff --staged
-git commit -m "fix: improve button contrast"
-git push -u origin HEAD
-```
+1. Work on your own branch and try the change locally.
+2. Push the branch and open a pull request to `main`. Say what changed and how you tested it. Request a senior review.
+3. If the senior asks for changes, push your fixes to the same branch. Leave the merge to the senior.
 
-Stage related test or translation files explicitly too. `git diff --staged` shows what will actually go into the commit.
+Example PR description: “I fixed the focus ring on the Welcome button. I opened the Greek and English demo pages and tabbed to the button on both.”
 
-**On your laptop:** Git starts the hook installed by Husky. The hook calls `lint-staged`. For staged TypeScript files it runs ESLint to catch configured code issues and apply available fixes, then Prettier to format the code. If the commit stops, fix the reported problem, stage your fix and commit again. The hook does not run the build or Playwright.
+## Seniors: review and merge
 
-**On GitHub:** Open a PR against `main`. Describe what changed, how you tested it and, for a UI change, include synthetic screenshots in Greek and English. Run the [pre-PR checks](https://github.com/gtaras7/frontend-repo/wiki/Testing-and-troubleshooting) and request the team’s AI review plus a human review. GitHub requires an up-to-date branch, a passing `verify` check, resolved conversations and one approving review from someone other than the author. New changes can dismiss an old approval.
+A senior reviews the diff, requests fixes if needed, and merges into `main` after approval and a passing `verify` check. The author cannot approve their own PR. Check the student's test notes, review the change against the ticket, and resolve feedback. If the change affects a screen, run the relevant Playwright tests. If CI fails, help the student diagnose it rather than bypassing the check.
 
-Husky gives fast local feedback. CI checks the PR, and branch protection enforces the merge rules. A successful commit alone does not mean the PR can merge. See [CONTRIBUTING.md](https://github.com/gtaras7/frontend-repo/blob/main/CONTRIBUTING.md).
+Formatting runs on commit. The commands in [Testing and troubleshooting](https://github.com/gtaras7/frontend-repo/wiki/Testing-and-troubleshooting) are a reference, not a checklist for opening a PR. For the hook and formatter details, see [Tooling files explained](https://github.com/gtaras7/frontend-repo/wiki/Tooling-files-explained).
